@@ -1,0 +1,2173 @@
+{
+ "maj": "2026-12-27",
+ "version": "Saison 2, partie I",
+ "banniere": [
+  {
+   "i": "noel",
+   "e": "2027-01-20T23:59:00Z",
+   "t": "Fête de Givrastre, jusqu'au 20 janvier",
+   "alt": "Conquorne souffle dans son cor au-dessus d'un village enneigé, illustration officielle d'Aniimo",
+   "neige": 1
+  }
+ ],
+ "prochaine": {
+  "quand": "2027-01-21T02:00:00Z",
+  "nom": "Saison 2, partie II"
+ },
+ "quotidien": [
+  {
+   "id": "weston",
+   "t": "Vendeur mystérieux",
+   "r": "Regarde s'il vend du très rare",
+   "i": "cube"
+  },
+  {
+   "id": "coffre",
+   "t": "Chasse aux œufs",
+   "r": "4 à 6 coffres par jour",
+   "i": "coffre",
+   "d": [
+    "Jusqu'au 20 janvier : bats le Boulabée des neiges 3 fois, voir Événements.",
+    "Parties rapides en Normal : fouille seulement les coffres à l'extérieur, puis évacue vers 20 000 de butin.",
+    "Certains rangs ont 5 ou 6 coffres par jour : prends-les aussi."
+   ],
+   "b": [
+    [
+     "credit",
+     600000
+    ],
+    [
+     "tampon",
+     0
+    ]
+   ],
+   "e": [
+    {
+     "id": "c1",
+     "t": "Coffre 1",
+     "b": [
+      [
+       "credit",
+       150000
+      ],
+      [
+       "tampon",
+       0
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "t": "Coffre 2",
+     "b": [
+      [
+       "credit",
+       150000
+      ],
+      [
+       "tampon",
+       0
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "t": "Coffre 3",
+     "b": [
+      [
+       "credit",
+       150000
+      ],
+      [
+       "tampon",
+       0
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "t": "Coffre 4",
+     "b": [
+      [
+       "credit",
+       150000
+      ],
+      [
+       "tampon",
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "logis",
+   "t": "Logis",
+   "r": "Commandes, voyages, œufs",
+   "i": "logis",
+   "b": [
+    [
+     "credit",
+     150000
+    ],
+    [
+     "piece",
+     0
+    ],
+    [
+     "tampon",
+     0
+    ],
+    [
+     "oeuf-x",
+     0
+    ]
+   ],
+   "g": "logis-g",
+   "e": [
+    {
+     "id": "cmd",
+     "t": "Livrer les commandes",
+     "r": "Nouvelles à 5 h et à 17 h",
+     "b": [
+      [
+       "credit",
+       150000
+      ],
+      [
+       "piece",
+       0
+      ],
+      [
+       "tampon",
+       0
+      ]
+     ]
+    },
+    {
+     "id": "act",
+     "t": "Changer les mauvaises commandes",
+     "r": "5 actualisations gratuites"
+    },
+    {
+     "id": "rec",
+     "t": "Récolter et relancer",
+     "r": "Aucune installation en rouge",
+     "b": [
+      [
+       "piece",
+       0
+      ]
+     ]
+    },
+    {
+     "id": "voy",
+     "t": "Relancer un voyage de 20 h",
+     "r": "Camping, le plus généreux",
+     "b": [
+      [
+       "oeuf-x",
+       0
+      ]
+     ]
+    },
+    {
+     "id": "oeu",
+     "t": "Remplir les Éclorateurs",
+     "r": "Le week-end, les œufs les plus longs : deux fois plus rapide"
+    },
+    {
+     "id": "car",
+     "t": "Faire 5 caresses"
+    }
+   ]
+  },
+  {
+   "id": "boss",
+   "t": "Primergie"
+  },
+  {
+   "id": "enr",
+   "t": "Enrichir"
+  },
+  {
+   "id": "photo",
+   "t": "Activité quotidienne",
+   "r": "5 captures et 1 photo",
+   "i": "oeuf-e",
+   "b": [
+    [
+     "oeuf-e",
+     1
+    ],
+    [
+     "hyper",
+     10
+    ],
+    [
+     "croissance",
+     10
+    ],
+    [
+     "scintille",
+     30
+    ],
+    [
+     "tampon",
+     10
+    ]
+   ],
+   "e": [
+    {
+     "id": "cap",
+     "t": "5 captures"
+    },
+    {
+     "id": "pho",
+     "t": "1 photo",
+     "r": "Prends-la pendant une capture"
+    },
+    {
+     "id": "cof",
+     "t": "Ouvrir les coffres",
+     "r": "500 points avec tes boss du jour"
+    }
+   ]
+  }
+ ],
+ "jours": [
+  {
+   "note": "Nouvelle semaine, tout est de retour",
+   "enr": [
+    "Utilise-les maintenant : tu en regagnes un par jour, tu en auras de nouveau 3 vendredi.",
+    "Attrape le plus d'Aniimo possible pendant les 3 minutes."
+   ],
+   "f": [
+    {
+     "id": "branche",
+     "t": "Œuf de la Branche",
+     "r": "Gratuit chaque lundi",
+     "i": "oeuf",
+     "d": [
+      "Tu reçois un œuf d'élite ou un œuf merveilleux.",
+      "Récupère aussi le coupon gratuit du Club Spirallonge, à Astra."
+     ],
+     "b": [
+      [
+       "oeuf-m",
+       0
+      ]
+     ]
+    },
+    {
+     "id": "terrain",
+     "t": "Recherche de terrain",
+     "r": "Choix bloqué pour la semaine",
+     "i": "tempestro",
+     "d": [
+      "Choisis ta zone : tu ne pourras plus en changer avant lundi prochain.",
+      "Choisis les Îles murmillon pour les 6 Échos de la mer. Les Plaines donnent des Pétales de Lumiris."
+     ],
+     "b": [
+      [
+       "echo",
+       6
+      ]
+     ],
+     "e": [
+      {
+       "id": "alp",
+       "t": "3 Alphas anormaux",
+       "r": "Crustabasse, Sucrini ou Jarrtillerie",
+       "b": [
+        [
+         "echo",
+         3
+        ]
+       ]
+      },
+      {
+       "id": "zon",
+       "t": "Monter l'énergie prismatique",
+       "r": "Dans une zone",
+       "b": [
+        [
+         "echo",
+         1
+        ]
+       ]
+      },
+      {
+       "id": "rec",
+       "t": "Récolter un objet anormal",
+       "b": [
+        [
+         "echo",
+         1
+        ]
+       ]
+      },
+      {
+       "id": "cap",
+       "t": "Capturer un Aniimo anormal",
+       "b": [
+        [
+         "echo",
+         1
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "note": "Vide tes Enrichir aujourd'hui",
+   "enr": [
+    "Utilise-les maintenant : tu en regagnes un par jour, tu en auras de nouveau 3 vendredi.",
+    "Attrape le plus d'Aniimo possible pendant les 3 minutes."
+   ],
+   "f": []
+  },
+  {
+   "note": "Garde tes Enrichir pour vendredi",
+   "f": [
+    {
+     "id": "sim",
+     "t": "Simulateur de holo-combat",
+     "r": "3 parcours par semaine",
+     "i": "cristetoile",
+     "d": [
+      "Un seul passage suffit par entraînement : la plus haute difficulté réussie donne aussi les lots de celles du dessous.",
+      "Les lots reviennent chaque lundi à 5 h."
+     ],
+     "b": [
+      [
+       "cristetoile",
+       9
+      ],
+      [
+       "sable",
+       18
+      ],
+      [
+       "poussiere",
+       27
+      ],
+      [
+       "cristal",
+       180
+      ],
+      [
+       "credit",
+       600000
+      ],
+      [
+       "tampon",
+       180
+      ],
+      [
+       "culbuton",
+       3
+      ],
+      [
+       "ultra",
+       5
+      ],
+      [
+       "scintille",
+       200
+      ]
+     ],
+     "e": [
+      {
+       "id": "feu",
+       "t": "Entraînement Feu",
+       "r": "À ta plus haute difficulté déjà réussie",
+       "i": "p-feu",
+       "b": [
+        [
+         "cristetoile",
+         3
+        ],
+        [
+         "sable",
+         6
+        ],
+        [
+         "poussiere",
+         9
+        ],
+        [
+         "cristal",
+         60
+        ],
+        [
+         "credit",
+         200000
+        ],
+        [
+         "tampon",
+         60
+        ],
+        [
+         "culbuton",
+         1
+        ]
+       ]
+      },
+      {
+       "id": "fou",
+       "t": "Entraînement Foudre",
+       "r": "À ta plus haute difficulté déjà réussie",
+       "i": "p-foudre",
+       "b": [
+        [
+         "cristetoile",
+         3
+        ],
+        [
+         "sable",
+         6
+        ],
+        [
+         "poussiere",
+         9
+        ],
+        [
+         "cristal",
+         60
+        ],
+        [
+         "credit",
+         200000
+        ],
+        [
+         "tampon",
+         60
+        ],
+        [
+         "culbuton",
+         1
+        ]
+       ]
+      },
+      {
+       "id": "gla",
+       "t": "Entraînement Glace",
+       "r": "À ta plus haute difficulté déjà réussie",
+       "i": "p-gel",
+       "b": [
+        [
+         "cristetoile",
+         3
+        ],
+        [
+         "sable",
+         6
+        ],
+        [
+         "poussiere",
+         9
+        ],
+        [
+         "cristal",
+         60
+        ],
+        [
+         "credit",
+         200000
+        ],
+        [
+         "tampon",
+         60
+        ],
+        [
+         "culbuton",
+         1
+        ]
+       ]
+      },
+      {
+       "id": "ome",
+       "t": "Défi d'Oméga",
+       "r": "6 points : 5 bons Aniipod ultra, 200 Scintilles et 600 Points",
+       "i": "ultra",
+       "b": [
+        [
+         "ultra",
+         5
+        ],
+        [
+         "scintille",
+         200
+        ]
+       ]
+      }
+     ],
+     "dif": [
+      [
+       "Facile, niveau 50",
+       [
+        [
+         "cristal",
+         30
+        ],
+        [
+         "credit",
+         100000
+        ],
+        [
+         "tampon",
+         60
+        ]
+       ]
+      ],
+      [
+       "Normal, niveau 55",
+       [
+        [
+         "cristal",
+         30
+        ],
+        [
+         "credit",
+         100000
+        ],
+        [
+         "culbuton",
+         1
+        ]
+       ]
+      ],
+      [
+       "Difficile, niveau 60",
+       [
+        [
+         "cristetoile",
+         1
+        ],
+        [
+         "sable",
+         2
+        ],
+        [
+         "poussiere",
+         3
+        ]
+       ]
+      ],
+      [
+       "Défi, niveau 65",
+       [
+        [
+         "cristetoile",
+         1
+        ],
+        [
+         "sable",
+         2
+        ],
+        [
+         "poussiere",
+         3
+        ]
+       ]
+      ],
+      [
+       "Épreuve, niveau 73",
+       [
+        [
+         "cristetoile",
+         1
+        ],
+        [
+         "sable",
+         2
+        ],
+        [
+         "poussiere",
+         3
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "note": "Le Nexus ouvre, garde tes œufs longs",
+   "f": [
+    {
+     "id": "nexus",
+     "t": "Nexus de holo-combat",
+     "r": "Jusqu'à 80 étoiles",
+     "nexus": 1,
+     "b": [
+      [
+       "cristetoile",
+       5
+      ],
+      [
+       "oeuf-m",
+       1
+      ],
+      [
+       "cristal",
+       200
+      ],
+      [
+       "culbuton",
+       4
+      ],
+      [
+       "noyau",
+       2
+      ],
+      [
+       "tampon",
+       300
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "note": "Enrichir boostés, œufs deux fois plus rapides",
+   "boost": 1,
+   "f": [
+    {
+     "id": "nexus",
+     "t": "Nexus de holo-combat",
+     "r": "Jusqu'à 80 étoiles",
+     "nexus": 1,
+     "b": [
+      [
+       "cristetoile",
+       5
+      ],
+      [
+       "oeuf-m",
+       1
+      ],
+      [
+       "cristal",
+       200
+      ],
+      [
+       "culbuton",
+       4
+      ],
+      [
+       "noyau",
+       2
+      ],
+      [
+       "tampon",
+       300
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "note": "Les bonus du week-end continuent",
+   "boost": 1,
+   "f": [
+    {
+     "id": "etoile",
+     "t": "Machine Super Lucky Star",
+     "r": "≈ 10 tirages par semaine",
+     "i": "voxel",
+     "d": [
+      "Elle est à Astra. Un tirage coûte 100 Pièces voxelisées, soit environ 10 tirages par semaine."
+     ],
+     "b": [
+      [
+       "credit",
+       1900000
+      ]
+     ]
+    },
+    {
+     "id": "nexus",
+     "t": "Nexus de holo-combat",
+     "r": "Jusqu'à 80 étoiles",
+     "nexus": 1,
+     "b": [
+      [
+       "cristetoile",
+       5
+      ],
+      [
+       "oeuf-m",
+       1
+      ],
+      [
+       "cristal",
+       200
+      ],
+      [
+       "culbuton",
+       4
+      ],
+      [
+       "noyau",
+       2
+      ],
+      [
+       "tampon",
+       300
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "note": "On dépense tout avant lundi 5 h",
+   "boost": 1,
+   "f": [
+    {
+     "id": "tampons",
+     "t": "Tampons d'azur",
+     "r": "À dépenser avant lundi",
+     "i": "tampon",
+     "d": [
+      "Calcul pour 1 000 tampons gagnés dans la semaine."
+     ],
+     "b": [
+      [
+       "echo",
+       4
+      ],
+      [
+       "veine",
+       10
+      ],
+      [
+       "credit",
+       600000
+      ]
+     ],
+     "e": [
+      {
+       "id": "ech",
+       "t": "4 Échos de la mer",
+       "r": "50 tampons pièce",
+       "b": [
+        [
+         "echo",
+         4
+        ]
+       ]
+      },
+      {
+       "id": "vei",
+       "t": "10 Essences de veine",
+       "r": "50 tampons pièce",
+       "b": [
+        [
+         "veine",
+         10
+        ]
+       ]
+      },
+      {
+       "id": "cre",
+       "t": "Le reste en Crédits",
+       "r": "2 000 par tampon",
+       "b": [
+        [
+         "credit",
+         600000
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nexus",
+     "t": "Nexus de holo-combat",
+     "r": "Jusqu'à 80 étoiles",
+     "nexus": 1,
+     "b": [
+      [
+       "cristetoile",
+       5
+      ],
+      [
+       "oeuf-m",
+       1
+      ],
+      [
+       "cristal",
+       200
+      ],
+      [
+       "culbuton",
+       4
+      ],
+      [
+       "noyau",
+       2
+      ],
+      [
+       "tampon",
+       300
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "veine": [
+  {
+   "s": "2026-12-21T04:00:00Z",
+   "e": "2026-12-28T03:59:00Z",
+   "p": "Jarrtillerie",
+   "z": [
+    [
+     "Île de la Brume-Marée",
+     "Jarrmini"
+    ],
+    [
+     "Isthme du zéphyr",
+     "Cabaroc"
+    ]
+   ],
+   "i": [
+    "jarrtillerie-p"
+   ]
+  },
+  {
+   "s": "2026-12-28T04:00:00Z",
+   "e": "2027-01-04T03:59:00Z",
+   "p": "Pincemagot",
+   "z": [
+    [
+     "Hauts-fonds du couchant",
+     "Pincécu"
+    ],
+    [
+     "Détroit argenté",
+     "Crabourgeon"
+    ]
+   ],
+   "i": [
+    "pincemagot-p"
+   ]
+  },
+  {
+   "s": "2027-01-04T04:00:00Z",
+   "e": "2027-01-11T03:59:00Z",
+   "p": "Vapofeu",
+   "z": [
+    [
+     "Contrées givrées",
+     "Vapofour"
+    ],
+    [
+     "Crête des crocs",
+     "Loufeuteau"
+    ]
+   ],
+   "i": [
+    "vapofeu-p"
+   ]
+  },
+  {
+   "s": "2027-01-11T04:00:00Z",
+   "e": "2027-01-18T03:59:00Z",
+   "p": "Les quatre prismana de la saison",
+   "z": [
+    [
+     "Marécages rosés et Champs de Cumulaine",
+     "Frottêtard"
+    ],
+    [
+     "Île de la Brume-Marée et Isthme du zéphyr",
+     "Jarrtillerie"
+    ],
+    [
+     "Hauts-fonds du couchant et Détroit argenté",
+     "Pincemagot"
+    ],
+    [
+     "Contrées givrées et Crête des crocs",
+     "Vapofeu"
+    ]
+   ],
+   "i": [
+    "frottetard-p",
+    "jarrtillerie-p",
+    "pincemagot-p",
+    "vapofeu-p"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "tempestro",
+   "n": "Tempestro",
+   "i": "tempestro",
+   "p": 2,
+   "s": "2026-12-18T10:00:00Z",
+   "e": "2027-03-03T23:59:00Z",
+   "b": [
+    [
+     "pod-l",
+     1
+    ],
+    [
+     "appel",
+     1
+    ]
+   ],
+   "d": [
+    "Chaque semaine : 4 Échos aux tampons, 6 à la Recherche de terrain.",
+    "Une lettre de commission à 428 Scintilles donne 5 Échos."
+   ],
+   "e2": [
+    {
+     "id": "pod",
+     "t": "Aniipod légendaire de Tempestro",
+     "r": "99 Échos de la mer",
+     "i": "pod-l"
+    },
+    {
+     "id": "art",
+     "t": "Appel de l'Océan, son artéfact",
+     "r": "30 Échos, Boutique du voyage légendaire",
+     "i": "appel"
+    },
+    {
+     "id": "tra",
+     "t": "Recherche de traces",
+     "r": "5 indices, un par jour : 5 Échos",
+     "i": "echo"
+    },
+    {
+     "id": "eti",
+     "t": "2e Aniipod, étincelant garanti",
+     "r": "49 Échos, potentiel parfait minimum",
+     "i": "pod-l"
+    }
+   ]
+  },
+  {
+   "id": "boulneige",
+   "n": "Boulabée des neiges",
+   "i": "boulneige",
+   "p": 1.5,
+   "s": "2026-12-24T11:00:00Z",
+   "e": "2027-01-20T23:59:00Z",
+   "b": [
+    [
+     "boite",
+     1
+    ]
+   ],
+   "e2": [
+    {
+     "id": "v1",
+     "t": "1re victoire",
+     "r": "Conque dorée et Boîte d'œuf mystère",
+     "i": "boite"
+    },
+    {
+     "id": "v2",
+     "t": "2e victoire"
+    },
+    {
+     "id": "v3",
+     "t": "3e victoire",
+     "r": "Collectible limité « Bulles de Rêverie - Joie » et Conque dorée",
+     "i": "boulneige"
+    }
+   ],
+   "d": [
+    "Dans la Chasse aux œufs, au Sanctuaire, en Cauchemar ou Chaos.",
+    "Il apparaît aux Sanctuaires perdus 31, 33, 38, 61 et 62.",
+    "Type Terre et Glace : attaque en Plante."
+   ]
+  },
+  {
+   "id": "appelg",
+   "n": "Appel Givrastre",
+   "i": "scintille",
+   "p": 1,
+   "s": "2026-12-24T11:00:00Z",
+   "e": "2027-01-20T23:59:00Z",
+   "b": [
+    [
+     "scintille",
+     450
+    ]
+   ],
+   "e2": [
+    {
+     "id": "nor",
+     "t": "9 combats en normal",
+     "r": "100 fleurs Givrastre chacun"
+    },
+    {
+     "id": "ava",
+     "t": "9 combats en avancé",
+     "r": "50 Scintilles chacun, et une carte de profil exclusive à la fin",
+     "i": "scintille"
+    }
+   ],
+   "d": [
+    "À Astra. Les combats s'ouvrent petit à petit et restent ouverts jusqu'à la fin."
+   ]
+  },
+  {
+   "id": "arbre",
+   "n": "Arbre du parc : 14 décorations",
+   "i": "logis",
+   "p": 1,
+   "s": "2026-12-24T11:00:00Z",
+   "e": "2027-01-20T23:59:00Z",
+   "b": [
+    [
+     "scintille",
+     240
+    ]
+   ],
+   "e2": [
+    {
+     "id": "d7",
+     "t": "7 décorations",
+     "r": "90 Scintilles, une décoration par jour",
+     "i": "scintille"
+    },
+    {
+     "id": "d14",
+     "t": "14 décorations",
+     "r": "150 Scintilles et le traîneau à grelots, commence avant le 7 janvier",
+     "i": "scintille"
+    }
+   ],
+   "d": [
+    "Renouveau Givrastre : camping-car niveau 10 et quête Acte Sept terminée."
+   ]
+  },
+  {
+   "id": "coop",
+   "n": "Chasse aux œufs à plusieurs",
+   "i": "coffre",
+   "nf": 1,
+   "s": "2026-12-24T11:00:00Z",
+   "e": "2027-01-20T23:59:00Z",
+   "b": [
+    [
+     "boite",
+     0
+    ],
+    [
+     "scintille",
+     50
+    ]
+   ],
+   "e2": [
+    {
+     "id": "x1",
+     "t": "1 extraction réussie"
+    },
+    {
+     "id": "x5",
+     "t": "5 extractions réussies"
+    },
+    {
+     "id": "x10",
+     "t": "10 extractions réussies"
+    }
+   ],
+   "d": [
+    "À 2 joueurs ou plus, en Cauchemar ou au-dessus.",
+    "Donne aussi des Tickets du chaos et une boîte surprise de collectible."
+   ]
+  },
+  {
+   "id": "sim1",
+   "n": "Simulateur : premières réussites",
+   "i": "marque",
+   "p": 1,
+   "s": "2026-12-10T07:00:00Z",
+   "e": "2027-01-21T03:59:00Z",
+   "b": [
+    [
+     "cristetoile",
+     6
+    ],
+    [
+     "marque",
+     15
+    ],
+    [
+     "scintille",
+     1200
+    ],
+    [
+     "flux",
+     18
+    ],
+    [
+     "rosee",
+     200
+    ],
+    [
+     "rosee2",
+     100
+    ]
+   ],
+   "e2": [
+    {
+     "id": "fac",
+     "t": "Facile",
+     "r": "Niveau 50, Feu, Foudre et Glace",
+     "i": "cristal",
+     "b": [
+      [
+       "scintille",
+       150
+      ],
+      [
+       "rosee",
+       200
+      ],
+      [
+       "rosee2",
+       100
+      ]
+     ],
+     "v": 1
+    },
+    {
+     "id": "nor",
+     "t": "Normal",
+     "r": "Niveau 55, les 3 entraînements",
+     "i": "flux",
+     "b": [
+      [
+       "scintille",
+       150
+      ],
+      [
+       "flux",
+       18
+      ]
+     ],
+     "v": 1
+    },
+    {
+     "id": "dif",
+     "t": "Difficile",
+     "r": "Niveau 60, les 3 entraînements",
+     "i": "marque",
+     "b": [
+      [
+       "scintille",
+       300
+      ],
+      [
+       "marque",
+       3
+      ]
+     ],
+     "v": 1
+    },
+    {
+     "id": "def",
+     "t": "Défi",
+     "r": "Niveau 65, les 3 entraînements",
+     "i": "cristetoile",
+     "b": [
+      [
+       "scintille",
+       300
+      ],
+      [
+       "cristetoile",
+       3
+      ],
+      [
+       "marque",
+       6
+      ]
+     ],
+     "v": 1
+    },
+    {
+     "id": "epr",
+     "t": "Épreuve",
+     "r": "Niveau 73, les 3 entraînements",
+     "i": "cristetoile",
+     "b": [
+      [
+       "scintille",
+       300
+      ],
+      [
+       "cristetoile",
+       3
+      ],
+      [
+       "marque",
+       6
+      ]
+     ],
+     "v": 1
+    }
+   ],
+   "d": [
+    "Une seule fois par saison et par difficulté.",
+    "Facile, Normal et Difficile donnent aussi 3 Graines de Potentiel par entraînement."
+   ]
+  },
+  {
+   "id": "givrastre",
+   "n": "Vœux Givrastre",
+   "i": "conchkid",
+   "p": 1,
+   "s": "2026-12-18T10:00:00Z",
+   "e": "2027-01-20T23:59:00Z",
+   "b": [
+    [
+     "cube",
+     1
+    ],
+    [
+     "oeuf",
+     1
+    ],
+    [
+     "cristetoile",
+     10
+    ],
+    [
+     "ultra",
+     5
+    ]
+   ],
+   "d": [
+    "Les fleurs viennent du cadeau du jour et du quiz du soir."
+   ],
+   "e2": [
+    {
+     "id": "ame",
+     "t": "Âme de Conquorne",
+     "r": "15 œufs Givrastre, un par jour : commence avant le 7 janvier",
+     "i": "conchkid"
+    },
+    {
+     "id": "con",
+     "t": "Œuf de Conquorne brillant",
+     "r": "750 fleurs, compte pour l'Âme",
+     "i": "oeuf-m"
+    },
+    {
+     "id": "cub",
+     "t": "Cube étincelant",
+     "r": "1 500 fleurs",
+     "i": "cube"
+    },
+    {
+     "id": "oeu",
+     "t": "Œuf étincelant",
+     "r": "500 fleurs",
+     "i": "oeuf"
+    },
+    {
+     "id": "cri",
+     "t": "10 Essences de cristétoile",
+     "r": "300 fleurs pièce",
+     "i": "cristetoile"
+    },
+    {
+     "id": "ult",
+     "t": "5 Aniipods ultra",
+     "r": "300 fleurs pièce",
+     "i": "ultra"
+    }
+   ]
+  },
+  {
+   "id": "cadeau",
+   "n": "Cadeau Givrastre",
+   "i": "pigment",
+   "p": 1,
+   "s": "2026-12-24T04:00:00Z",
+   "e": "2027-01-20T23:59:00Z",
+   "b": [
+    [
+     "pigment",
+     1
+    ],
+    [
+     "cube",
+     1
+    ],
+    [
+     "oeuf",
+     1
+    ]
+   ],
+   "e2": [
+    {
+     "id": "j14",
+     "t": "14 connexions",
+     "r": "Œuf, Cube et Pigment étincelants : commence avant le 7 janvier",
+     "i": "pigment"
+    }
+   ]
+  },
+  {
+   "id": "connexion",
+   "n": "Ouverture de la mer chantante",
+   "i": "cube",
+   "p": 1,
+   "s": "2026-12-10T07:00:00Z",
+   "e": "2027-01-20T23:59:00Z",
+   "b": [
+    [
+     "cube",
+     1
+    ],
+    [
+     "oeuf",
+     1
+    ],
+    [
+     "ultra",
+     2
+    ]
+   ],
+   "e2": [
+    {
+     "id": "j7",
+     "t": "7 connexions",
+     "r": "Commence avant le 14 janvier",
+     "i": "cube"
+    }
+   ]
+  },
+  {
+   "id": "succes",
+   "n": "Succès de saison",
+   "i": "oeuf-x",
+   "p": 1,
+   "s": "2026-12-10T07:00:00Z",
+   "e": "2027-01-20T23:59:00Z",
+   "b": [
+    [
+     "oeuf-x",
+     1
+    ],
+    [
+     "scintille",
+     1500
+    ]
+   ],
+   "e2": [
+    {
+     "id": "r12",
+     "t": "Rang 12 : Œuf de Malaglace prismana",
+     "r": "10 000 points",
+     "i": "oeuf-x"
+    },
+    {
+     "id": "r16",
+     "t": "Rang 16 : 600 Scintilles",
+     "r": "15 000 points, le dernier",
+     "i": "scintille"
+    }
+   ]
+  },
+  {
+   "id": "devine",
+   "n": "Devine cet Aniimo",
+   "i": "cristal",
+   "s": "2026-12-24T11:00:00Z",
+   "e": "2027-01-02T23:59:00Z",
+   "b": [
+    [
+     "cristal",
+     0
+    ]
+   ],
+   "d": [
+    "Quiz chaque soir de 19 h à 1 h, à Astra.",
+    "Jusqu'à 150 fleurs Givrastre par soir, pour la boutique."
+   ]
+  },
+  {
+   "id": "enq1",
+   "n": "Enquête sur l'écologie d'Idylle",
+   "i": "pistage",
+   "s": "2026-12-25T04:00:00Z",
+   "e": "2027-01-01T03:59:00Z",
+   "b": [
+    [
+     "cristal",
+     100
+    ],
+    [
+     "credit",
+     100000
+    ],
+    [
+     "pistage",
+     25
+    ]
+   ],
+   "d": [
+    "3 points suffisent pour tout prendre."
+   ]
+  },
+  {
+   "id": "cli2",
+   "n": "Clichés prismana : Pincemagot",
+   "i": "pincemagot-p",
+   "s": "2026-12-28T04:00:00Z",
+   "e": "2027-01-04T03:59:00Z",
+   "b": [
+    [
+     "cristal",
+     50
+    ],
+    [
+     "veine",
+     1
+    ]
+   ],
+   "d": [
+    "Photographie les types étincelants de Pincemagot prismana."
+   ]
+  },
+  {
+   "id": "glam",
+   "n": "Étoile glamour",
+   "i": "voxel",
+   "s": "2027-01-01T04:00:00Z",
+   "e": "2027-01-08T03:59:00Z",
+   "b": [
+    [
+     "cristal",
+     100
+    ],
+    [
+     "voxel",
+     100
+    ]
+   ]
+  },
+  {
+   "id": "cli3",
+   "n": "Clichés prismana : Vapofeu",
+   "i": "vapofeu-p",
+   "s": "2027-01-04T04:00:00Z",
+   "e": "2027-01-11T03:59:00Z",
+   "b": [
+    [
+     "cristal",
+     50
+    ],
+    [
+     "veine",
+     1
+    ]
+   ],
+   "d": [
+    "Photographie les types étincelants de Vapofeu prismana."
+   ]
+  },
+  {
+   "id": "enq2",
+   "n": "Enquête sur l'écologie d'Idylle",
+   "i": "pistage",
+   "s": "2027-01-08T04:00:00Z",
+   "e": "2027-01-15T03:59:00Z",
+   "b": [
+    [
+     "cristal",
+     100
+    ],
+    [
+     "credit",
+     100000
+    ],
+    [
+     "pistage",
+     25
+    ]
+   ],
+   "d": [
+    "3 points suffisent pour tout prendre."
+   ]
+  },
+  {
+   "id": "iles",
+   "n": "Secrets des Îles murmillon",
+   "i": "rosee",
+   "s": "2026-12-10T07:00:00Z",
+   "e": "2027-01-20T23:59:00Z",
+   "b": [
+    [
+     "cristal",
+     390
+    ]
+   ],
+   "d": [
+    "Exploration, captures et Défis de Nomade dans les Îles, à ton rythme."
+   ]
+  }
+ ],
+ "sources": [
+  [
+   "Annonce officielle de la saison 2",
+   "https://www.aniimo.com/newslist/detail/100386"
+  ],
+  [
+   "Note officielle du 24 décembre",
+   "https://www.aniimo.com/fr/newslist/detail/100413"
+  ],
+  [
+   "Wiki officiel",
+   "https://wiki.aniimo.com/"
+  ],
+  [
+   "AniimoTools",
+   "https://aniimotools.dev/fr/events/"
+  ],
+  [
+   "Atelier Gaming",
+   "https://www.ateliergaming.fr/aniimo-voeux-givrastres-abondance-de-veine-programme-fetes/"
+  ],
+  [
+   "Aniimo Guide",
+   "https://aniimoguide.com/news/aniimo-credits-farm"
+  ],
+  [
+   "Wikily",
+   "https://wikily.gg/aniimo/shops/weston"
+  ],
+  [
+   "AniiDex",
+   "https://aniidex.com/fr/events/mysterious-vendor/"
+  ],
+  [
+   "Aniimo Pocket",
+   "https://www.aniimopocket.com/fr/events/mysterious-vendor/"
+  ],
+  [
+   "Aniimo Guide, boss",
+   "https://aniimoguide.com/fr/bosses"
+  ],
+  [
+   "Aniimo Guide, Tempestro",
+   "https://aniimoguide.com/news/aniimo-tempestra-build"
+  ],
+  [
+   "AniimoTools, Givrastre",
+   "https://aniimotools.dev/fr/guides/starfrost-wishes/"
+  ],
+  [
+   "Aniimo Guide, simulateur",
+   "https://aniimoguide.com/holo-battle-sim"
+  ]
+ ],
+ "boss": [
+  {
+   "id": "nutrion",
+   "n": "Nutrion",
+   "z": "Bois brumeux",
+   "j": 0,
+   "o": 1,
+   "w": "Feu, Vent, Ténèbres",
+   "b": [
+    [
+     "rosee2",
+     100
+    ]
+   ],
+   "f": 3
+  },
+  {
+   "id": "voilotus",
+   "n": "Voilotus",
+   "z": "Bois brumeux",
+   "j": 0,
+   "w": "Vent, Foudre, Glace",
+   "b": [
+    [
+     "p-plante",
+     3
+    ]
+   ],
+   "f": 1
+  },
+  {
+   "id": "turbulaine",
+   "n": "Turbulaine",
+   "z": "Champs de Cumulaine",
+   "j": 0,
+   "w": "Foudre, Lumière",
+   "b": [
+    [
+     "p-vent",
+     3
+    ]
+   ],
+   "f": 1
+  },
+  {
+   "id": "astrophel",
+   "n": "Astrophel",
+   "z": "Grève d'échoflux",
+   "j": 1,
+   "o": 1,
+   "w": "Foudre, Plante, Glace",
+   "b": [
+    [
+     "sable",
+     4
+    ],
+    [
+     "poussiere",
+     8
+    ]
+   ],
+   "f": 3
+  },
+  {
+   "id": "terriloutre",
+   "n": "Terriloutre",
+   "z": "Grève d'échoflux",
+   "j": 1,
+   "w": "Foudre, Plante, Glace",
+   "b": [
+    [
+     "p-eau",
+     3
+    ]
+   ],
+   "f": 1
+  },
+  {
+   "id": "tubabec",
+   "n": "Tubabec",
+   "z": "Détroit argenté",
+   "j": 1,
+   "w": "Foudre, Lumière",
+   "b": [
+    [
+     "rosee2",
+     40
+    ],
+    [
+     "mega",
+     5
+    ]
+   ],
+   "f": 1
+  },
+  {
+   "id": "infergon",
+   "n": "Infergon",
+   "z": "Hautes-plaines ocres",
+   "j": 2,
+   "o": 1,
+   "w": "Eau, Terre",
+   "b": [
+    [
+     "cristetoile",
+     1
+    ]
+   ],
+   "f": 3
+  },
+  {
+   "id": "casquillon",
+   "n": "Casquillon",
+   "z": "Hautes-plaines ocres",
+   "j": 2,
+   "w": "Vent, Lumière",
+   "b": [
+    [
+     "sable",
+     2
+    ],
+    [
+     "poussiere",
+     4
+    ]
+   ],
+   "f": 2
+  },
+  {
+   "id": "jeyser",
+   "n": "Jeyser",
+   "z": "Chutes de Nuage-Lointain",
+   "j": 3,
+   "o": 1,
+   "w": "Foudre, Plante, Glace",
+   "b": [
+    [
+     "rosee",
+     100
+    ]
+   ],
+   "f": 3
+  },
+  {
+   "id": "algoglam",
+   "n": "Algoglam",
+   "z": "Baie du croissant",
+   "j": 3,
+   "w": "Vent, Foudre, Glace",
+   "b": [
+    [
+     "rosee",
+     40
+    ],
+    [
+     "mega",
+     5
+    ]
+   ],
+   "f": 2
+  },
+  {
+   "id": "vapofeu",
+   "n": "Vapofeu",
+   "z": "Contrées givrées",
+   "j": 4,
+   "o": 1,
+   "w": "",
+   "b": [
+    [
+     "rosee",
+     100
+    ]
+   ],
+   "f": 3
+  },
+  {
+   "id": "molosabre",
+   "n": "Molosabre",
+   "z": "Crête des crocs",
+   "j": 5,
+   "w": "Feu, Terre",
+   "b": [
+    [
+     "p-gel",
+     3
+    ]
+   ],
+   "f": 1
+  },
+  {
+   "id": "hurlebrasier",
+   "n": "Hurlebrasier",
+   "z": "Crête des crocs",
+   "j": 5,
+   "w": "Eau, Terre",
+   "b": [
+    [
+     "p-feu",
+     3
+    ]
+   ],
+   "f": 1
+  },
+  {
+   "id": "stellaria",
+   "n": "Stellaria",
+   "z": "Forêt des météores",
+   "j": 5,
+   "w": "Vent, Lumière",
+   "b": [
+    [
+     "p-nuit",
+     3
+    ]
+   ],
+   "f": 1
+  },
+  {
+   "id": "voltignasse",
+   "n": "Voltignasse",
+   "z": "Forêt des foudres",
+   "j": 5,
+   "w": "Glace, Ténèbres",
+   "b": [
+    [
+     "p-foudre",
+     3
+    ]
+   ],
+   "f": 1
+  },
+  {
+   "id": "pincemagot",
+   "n": "Pincemagot",
+   "z": "Hauts-fonds du couchant",
+   "j": 4,
+   "w": "Eau, Plante",
+   "b": [
+    [
+     "noyau",
+     5
+    ]
+   ],
+   "f": 2
+  },
+  {
+   "id": "sucrini",
+   "n": "Sucrini",
+   "z": "Marécages rosés",
+   "j": 6,
+   "w": "Feu, Terre",
+   "b": [
+    [
+     "sable",
+     2
+    ],
+    [
+     "poussiere",
+     4
+    ]
+   ],
+   "f": 3
+  },
+  {
+   "id": "magmarex",
+   "n": "Magmarex",
+   "z": "Isthme du zéphyr",
+   "j": 6,
+   "w": "Eau",
+   "b": [
+    [
+     "rosee2",
+     40
+    ],
+    [
+     "mega",
+     5
+    ]
+   ],
+   "f": 3
+  },
+  {
+   "id": "luminelle",
+   "n": "Luminelle",
+   "z": "Côte de maréeflore",
+   "j": 5,
+   "w": "Glace, Ténèbres",
+   "b": [
+    [
+     "sable",
+     2
+    ],
+    [
+     "poussiere",
+     4
+    ]
+   ],
+   "f": 1
+  },
+  {
+   "id": "boulabee",
+   "n": "Boulabée",
+   "z": "Vallée de béryl",
+   "j": 5,
+   "w": "Eau, Plante",
+   "b": [
+    [
+     "p-terre",
+     3
+    ]
+   ],
+   "f": 1
+  }
+ ],
+ "weston": [
+  {
+   "n": "Cube étincelant",
+   "p": 3000000,
+   "m": 1,
+   "i": "cube",
+   "x": 1
+  },
+  {
+   "n": "Œuf étincelant",
+   "p": 2000000,
+   "m": 1,
+   "i": "oeuf",
+   "x": 1
+  },
+  {
+   "n": "Essence de cristétoile",
+   "p": 600000,
+   "m": 2,
+   "i": "cristetoile",
+   "x": 1
+  },
+  {
+   "n": "Essence de veine",
+   "p": 210000,
+   "m": 2,
+   "i": "veine"
+  },
+  {
+   "n": "Batterie de primergie",
+   "p": 250000,
+   "m": 2,
+   "i": "batterie"
+  },
+  {
+   "n": "Aniipod ultra",
+   "p": 400000,
+   "m": 1,
+   "i": "ultra",
+   "x": 1
+  },
+  {
+   "n": "Fruit de capa",
+   "p": 2000000,
+   "m": 1,
+   "i": "capa",
+   "x": 1
+  },
+  {
+   "n": "Cristal omnisource",
+   "p": 5000000,
+   "m": 1,
+   "i": "omni",
+   "x": 1
+  },
+  {
+   "n": "Orbe prismana",
+   "p": 7500000,
+   "m": 1,
+   "i": "orbe",
+   "x": 1
+  },
+  {
+   "n": "Pigment étincelant",
+   "p": 5000000,
+   "m": 1,
+   "i": "pigment",
+   "x": 1
+  },
+  {
+   "n": "Sceau étincelant",
+   "p": 1000000,
+   "m": 1,
+   "i": "sceau",
+   "x": 1
+  }
+ ],
+ "nexus": [
+  {
+   "s": "2026-12-24T04:00:00Z",
+   "e": "2026-12-28T03:59:00Z",
+   "b": [
+    {
+     "id": "vapofeu",
+     "w": "Terre, Eau",
+     "n": "Vapofeu"
+    },
+    {
+     "id": "pincemagot",
+     "w": "Eau, Plante",
+     "n": "Pincemagot"
+    },
+    {
+     "id": "sucrini",
+     "w": "Feu, Terre",
+     "n": "Sucrini"
+    }
+   ]
+  },
+  {
+   "s": "2026-12-31T04:00:00Z",
+   "e": "2027-01-04T03:59:00Z",
+   "b": [
+    {
+     "id": "jarrtillerie",
+     "w": "Eau, Plante",
+     "n": "Jarrtillerie"
+    },
+    {
+     "id": "luminelle",
+     "w": "Glace, Ténèbres",
+     "n": "Luminelle"
+    },
+    {
+     "id": "cristocrabe",
+     "w": "Feu, Terre",
+     "n": "Cristocrabe"
+    }
+   ]
+  },
+  {
+   "s": "2027-01-07T04:00:00Z",
+   "e": "2027-01-11T03:59:00Z",
+   "b": [
+    {
+     "id": "voltignasse",
+     "w": "Glace, Ténèbres",
+     "n": "Voltignasse"
+    },
+    {
+     "id": "sucrini",
+     "w": "Feu, Terre",
+     "n": "Sucrini"
+    },
+    {
+     "id": "valsiris",
+     "w": "Feu, Vent, Ténèbres",
+     "n": "Valsiris"
+    }
+   ]
+  },
+  {
+   "s": "2027-01-14T04:00:00Z",
+   "e": "2027-01-18T03:59:00Z",
+   "b": [
+    {
+     "id": "astrophel",
+     "w": "Glace, Plante, Foudre",
+     "n": "Astrophel"
+    },
+    {
+     "id": "pincemagot",
+     "w": "Eau, Plante",
+     "n": "Pincemagot"
+    },
+    {
+     "id": "infergon",
+     "w": "Terre, Eau",
+     "n": "Infergon"
+    }
+   ]
+  }
+ ],
+ "noms": {
+  "credit": "Crédits",
+  "tampon": "Tampons d'azur",
+  "piece": "Pièces de logis",
+  "cristal": "Cristaux étincelants",
+  "scintille": "Scintille",
+  "oeuf-m": "Œuf merveilleux",
+  "oeuf-x": "Œuf mystère",
+  "oeuf-e": "Œuf d'élite",
+  "echo": "Échos de la mer",
+  "hyper": "Aniipods hyper",
+  "mega": "Aniipods méga",
+  "croissance": "Fruits de croissance",
+  "cristetoile": "Essence de cristétoile",
+  "veine": "Essences de veine",
+  "culbuton": "Culbutons",
+  "noyau": "Noyaux d'objet porté",
+  "poussiere": "Poussière d'étoile",
+  "sable": "Sable d'étoiles",
+  "rosee": "Rosée des Îles",
+  "rosee2": "Rosée des Plaines",
+  "p-feu": "Pierres d'embrasement",
+  "p-eau": "Pierres de vague",
+  "p-vent": "Pierres de rafale",
+  "p-gel": "Pierres de gel",
+  "p-foudre": "Pierres de rugissement",
+  "p-terre": "Pierres de terreau",
+  "p-plante": "Pierres de pousse",
+  "p-nuit": "Pierres d'obscurité",
+  "voxel": "Pièces voxelisées",
+  "pistage": "Pistage Aniipod",
+  "ultra": "Aniipods ultra",
+  "cube": "Cube étincelant",
+  "oeuf": "Œuf étincelant",
+  "pigment": "Pigment étincelant",
+  "pod-l": "Aniipod légendaire",
+  "appel": "Appel de l'Océan",
+  "flux": "Cristaux de flux",
+  "marque": "Marques du fort",
+  "boite": "Boîte d'œuf mystère"
+ },
+ "promos": [
+  {
+   "j": "2026-12-31",
+   "o": [
+    {
+     "i": "oeuf-x",
+     "n": "Œuf prismana",
+     "p": 4000000,
+     "m": 1,
+     "x": 1
+    },
+    {
+     "i": "sable",
+     "n": "Sable d'étoiles",
+     "p": 32000,
+     "m": 2
+    },
+    {
+     "i": "p-terre",
+     "n": "Terreau",
+     "p": 40000,
+     "m": 5
+    }
+   ]
+  },
+  {
+   "j": "2027-01-01",
+   "o": [
+    {
+     "i": "pigment",
+     "n": "Pigment étincelant",
+     "p": 5000000,
+     "m": 1,
+     "x": 1
+    },
+    {
+     "i": "oeuf-e",
+     "n": "Œuf incroyable Givrastre",
+     "p": 200000,
+     "m": 1
+    },
+    {
+     "i": "pistage",
+     "n": "Pistage Aniipod",
+     "p": 5000,
+     "m": 40
+    }
+   ]
+  },
+  {
+   "j": "2027-01-02",
+   "o": [
+    {
+     "i": "veine",
+     "n": "Essence de veine",
+     "p": 210000,
+     "m": 2
+    },
+    {
+     "i": "culbuton",
+     "n": "Culbuton",
+     "p": 80000,
+     "m": 5
+    },
+    {
+     "i": "oeuf-e",
+     "n": "Œuf incroyable Givrastre",
+     "p": 200000,
+     "m": 1
+    }
+   ]
+  }
+ ],
+ "stock": "https://aniidex.com/fr/events/mysterious-vendor/"
+}
